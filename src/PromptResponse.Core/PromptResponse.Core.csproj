@@ -19,7 +19,7 @@
     <!-- CMS/PKCS#7 (SignedCms) for industry-standard APR signatures. First-party
          Microsoft BCL package; ships with the runtime. -->
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.11" />
-    <PackageReference Include="YamlDotNet" Version="18.1.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 </Project>
